@@ -21,22 +21,22 @@ I build enterprise software that works. 10+ years across banking, healthcare, re
 ### **#1 BuildTrack** – Construction Management & Inventory System  
 Full-stack platform for project tracking, materials inventory, and procurement workflows. Solo-built with AI-assisted development.  
 **Tech:** .NET Core, React, Azure, MS SQL | **Scale:** Enterprise | **Status:** Production-Ready  
-👉 [View Repository](https://github.com/ErineLopez/BuildTrack) | [Setup Guide](README below)
+👉 [View Repository](https://github.com/erinelopez22/BuildTrack) | [Setup Guide](README below)
 
 ### **#2 AWS-AGMS** – Asset Gatekeeper Management System  
 Enterprise-grade asset lifecycle management with approval workflows, role-based access control, and real-time synchronization across teams.  
 **Tech:** .NET, React, Supabase, Azure | **Scale:** Enterprise | **Focus:** Workflow Automation  
-👉 [View Repository](https://github.com/ErineLopez/AWS-AGMS)
+👉 [View Repository](https://github.com/erinelopez22/AWS-AGMS)
 
 ### **#3 Photo_Editor** – Image Processing & Editing Tools  
 Full-featured photo editor with real-time filters, transformations, and batch processing capabilities.  
 **Tech:** React, TypeScript, Canvas API | **Focus:** Front-End / UI | **Use Case:** Image Manipulation  
-👉 [View Repository](https://github.com/ErineLopez/Photo_Editor)
+👉 [View Repository](https://github.com/erinelopez22/Photo_Editor)
 
 ### **#4 KL2J** – TypeScript Utility Library  
 Reusable collection of TypeScript utilities and helpers designed to accelerate development workflows.  
 **Tech:** TypeScript, Node.js | **Focus:** Developer Tools | **Type:** Library  
-👉 [View Repository](https://github.com/ErineLopez/KL2J)
+👉 [View Repository](https://github.com/erinelopez22/Photo_Editor)
 
 ---
 
