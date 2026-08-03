@@ -2,7 +2,7 @@
 
 **Senior .NET Developer | AI-First Engineer | Full-Stack Architect**
 
-I build enterprise software that works. 10+ years across banking, healthcare, retail, and construction—always shipping quality code, clear documentation, and reliable delivery.
+I build enterprise software that works. 11+ years across banking, healthcare, retail, and construction—always shipping quality code, clear documentation, and reliable delivery.
 
 ---
 
